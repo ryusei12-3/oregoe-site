@@ -28,4 +28,15 @@ a { color: var(--tint); }
 table { border-collapse: collapse; width: 100%; margin: 12px 0; font-size: 15px; }
 th, td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
 th { color: var(--muted); font-weight: 600; }
+/* App Store へのリンク（2026-12-03 公開）。Apple のバッジの画像は使わず文字のリンクにする */
+.store { margin: 20px 0 24px; }
+.store-link {
+  display: inline-block;
+  padding: 10px 20px;
+  border: 1px solid var(--tint);
+  border-radius: 999px;
+  font-weight: 600;
+  text-decoration: none;
+}
+.store-note { display: block; margin-top: 6px; color: var(--muted); font-size: 14px; }
 nav { margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--line); font-size: 15px; }
